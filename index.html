@@ -1,0 +1,2973 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nepal Premier League</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#003049",
+              secondary: "#D90429",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body>
+    <!-- nav bar -->
+    <header>
+      <div
+        class="fixed top-0 left-0 w-full z-50  navbar bg-primary w-auto lg:flex lg:flex-row items-center justify-between shadow-lg "
+      >
+        <div
+          class="font-bold text-white flex flex-col items-center justify-center text-2xl lg:justify-start md:pl-4 p-2"
+        >
+          <div class="flex">
+            <div>
+            <img
+            src="./assets/team-logos/npl.png"
+            class="h-8"
+            alt="npl"
+          />
+          </div>
+          <div class="px-1">
+            <h1>Nepal Premier League</h1>
+          </div>
+          </div>
+          <div class="flex text-slate-300 text-sm">
+            <h3>Festival of Himalayas</h3>
+          </div>
+        </div>
+
+        <div
+          class="hidden lg:flex lg:flex-row justify-between gap-10 mr-6 text-zinc-300"
+        >
+          <a href="#home" class="hover:text-slate-300 cursor-pointer">Home</a>
+          <a  href="#matches" class="hover:text-slate-300 cursor-pointer">Matches</a>
+          <a  href="#teams" class="hover:text-slate-300 cursor-pointer">Teams</a>
+          <a href="#teams" class="hover:text-slate-300 cursor-pointer">Players</a>
+          <a  href="#stats" class="hover:text-slate-300 cursor-pointer">Stats</a>
+          <a  href="#media" class="hover:text-slate-300 cursor-pointer">Media</a>
+          <a href="#news" class="hover:text-slate-300 cursor-pointer">News</a>
+          <a href="#fanzone" class="hover:text-slate-300 cursor-pointer">Fan Zone</a>
+          <a  href="#about" class="hover:text-slate-300 cursor-pointer">About</a>
+          <a href="#watchlive" class="hover:text-slate-300 cursor-pointer">Watch live</a>
+        </div>
+      </div>
+    </header>
+    <!-- home(hero) page -->
+    <section >
+      <div id="home" 
+        class="relative bg-gradient-to-r from-primary to-secondary md:grid grid-cols-2 mt-16 pt-4 scroll-mt-24"
+      >
+      <div class="absolute inset-0 bg-[url('/assets/team-logos/TU-Cricket-Ground.jpg')] bg-cover bg-center opacity-20"></div>
+        <div>
+          <div class="w-1/2 text-white ml-8">
+            <div class="text-7xl md:text-8xl font-bold">
+              <h1>Nepal Premier</h1>
+              <h1 class="text-[#F08E0D]">League</h1>
+            </div>
+            <h3 class="text-3xl mt-4">More than just a game</h3>
+            <h4 class="text-xl">
+              Legends rise, rivalries ignite, and fans unite.
+            </h4>
+          </div>
+          <div class="text-white flex flex-col mx-6 md:flex-row items-center">
+            <div
+              class="m-2 rounded-lg p-2 mt-4 w-full text-center text-xl font-semibold bg-gradient-to-r from-red-600 to-yellow-500 transform transition-transform duration-300 hover:scale-105 md:w-48"
+            >
+              <i class="fa-solid fa-play"></i>
+              <button>Watch Live Now</button>
+            </div>
+            <div
+              class="m-2 rounded-lg p-2 mt-4 w-full border-2 hover:bg-white hover:text-secondary text-center text-xl font-semibold transform transition-transform duration-300 hover:scale-105 md:w-48"
+            >
+              <i class="fa-solid fa-ticket"></i>
+              <button>Get Tickets</button>
+            </div>
+          </div>
+          <div class="ml-6 flex flex-row p-6 text-center text-white">
+            <div
+              class="m-2 w-32 bg-white/40 backdrop-blur-md rounded-lg h-32 border-white/20 shadow-lg text-center pt-4"
+            >
+             <div class="text-yellow-400 text-2xl">
+               <i class="fa-solid fa-trophy"></i>
+             </div>
+              <h1 class="text-2xl pt-1 font-bold">Rs. 1cr</h1>
+              <h1 class="text-zinc-300">Prize Pool</h1>
+            </div>
+            <div
+              class="m-2 w-32 bg-white/40 backdrop-blur-md rounded-lg h-32 border-1 shadow-lg text-center pt-4"
+            >
+            <div class="text-blue-300 text-2xl">
+              <i class="fa-solid fa-users"></i>
+            </div>
+              <h1 class="text-2xl pt-1 font-bold">50M+</h1>
+              <h1 class="text-zinc-300">Viewers</h1>
+            </div>
+            <div
+              class="m-2 w-32 bg-white/40 backdrop-blur-md rounded-lg h-32 border-1 shadow-lg text-center pt-4"
+            >
+            <div class="text-green-300 text-2xl">
+             <i class="fa-solid fa-arrow-trend-up"></i>
+            </div>
+              <h1 class="text-2xl pt-1 font-bold">32</h1>
+              <h1 class="text-zinc-300">Matches</h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:mr-16">
+          <div
+            class="text-center text-white bg-black/30 backdrop-blur-md m-4 rounded-3xl border p-8"
+          >
+            <div class="text-2xl font-bold p-2 text-yellow-400">
+              <i class="fa-solid fa-clock"></i>
+              <h1>Next Match</h1>
+            </div>
+            <div class="text-3xl font-bold">
+              <div class="flex p-6 justify-center items-center">
+              <div>
+                  <img
+                  src="./assets/team-logos/karnali-yaks.webp"
+                  class="h-24 w-auto"
+                  alt="karnali yaks"
+                />
+              </div>
+                <div>
+                  <h1 class="pt-10 p-4 text-yellow-500">VS</h1>
+                </div>
+                <div>
+                  <img
+                  src="./assets/team-logos/janakpur-bolts.webp"
+                  class="h-24 rounded-[50%] w-auto"
+                  alt="janakpur bolts"
+                />
+                </div>
+              </div>
+              <h1>Karnali Yaks VS Janakpur Bolts</h1>
+            </div>
+            <div class="flex justify-center items-center rounded-lg">
+              <h1 class="bg-zinc-600 p-2 m-1 rounded-lg">
+                August 29, 3:15 PM NST
+              </h1>
+            </div>
+            <div class="text-lg font-semibold">
+              <h1>TU Ground Kritipur, Kathmandu</h1>
+            </div>
+            <div class="text-xl font-semibold p-4 pb-6">
+              <h1
+                class="bg-gradient-to-r from-green-400 to-blue-500 p-3 rounded-md"
+              >
+                Set Match Remainder
+              </h1>
+            </div>
+          </div>
+          <div
+            class="rounded-3xl border text-white text-center p-4 bg-black/30 backdrop-blur-md m-4 my-6"
+          >
+            <h1 class="text-2xl font-bold">Tournament Progress</h1>
+            <div>
+              <div class="flex p-1 justify-between">
+                <div>
+                  <h1 class="font-semibold">League Stage</h1>
+                </div>
+                <div class=" text-green-400 font-semibold">
+                  <h1>75% completed</h1>
+                </div>
+              </div>
+              <div class="w-full bg-gray-300 rounded-full h-6 overflow-hidden">
+                <div
+                  class="bg-gradient-to-r from-green-400 to-blue-500 h-6 rounded-full"
+                  style="width: 75%"
+                ></div>
+              </div>
+              <div class="flex p-4 justify-between">
+                <div class="text-lg font-bold">
+                  <h1>24</h1>
+                  <h1>Matches Played</h1>
+                </div>
+                <div class="text-lg font-bold ">
+                  <h1>8</h1>
+                  <h1>Remaining</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--  live match center-->
+    <section>
+      <div class="mx-6">
+        <div class="text-center">
+          <div class="text-4xl font-bold p-2 mt-8">
+            <h1>Live Match Center</h1>
+          </div>
+          <div class="text-slate-600 text-lg mb-8">
+            <h1>Updates from the ongoing match</h1>
+          </div>
+        </div>
+        <div class="grid lg:grid-cols-3 m">
+          <div class="lg:col-span-2 mx-2">
+            <div class="shadow-lg border-2 border-orange-600 rounded-lg">
+              <div
+                class="text-center bg-gradient-to-r from-pink-50 to-blue-50 p-4 rounded-lg"
+              >
+                <h1 class="text-3xl font-bold">Match 15-League Stage</h1>
+                <h1>TU Ground,Kritipur</h1>
+              </div>
+              <div
+                class="m-4 bg-blue-100 p-3 rounded-lg border-2 border-blue-300 flex justify-between items-center"
+              >
+                <div class="flex flex-col">
+                  <div class="flex">
+                    <img
+                      src="./assets/team-logos/pokhara-avengers-copy-removebg-preview.png"
+                      class="h-8"
+                      alt=""
+                    />
+
+                    <div>
+                      <h1 class="text-lg font-bold flex">Pokhara Avengers</h1>
+                      <h1 class="text-zinc-600 flex justify-start text-sm">
+                        20 overs
+                      </h1>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="text-right text-2xl font-bold">142/8</div>
+                  <div class="text-zinc-500 text-sm">Run Rate:7.10</div>
+                </div>
+              </div>
+              <div
+                class="m-4 bg-orange-100 p-3 rounded-lg border-2 border-orange-400 flex justify-between items-center"
+              >
+                <div class="flex flex-col">
+                  <div class="flex">
+                    <img
+                      src="./assets/team-logos/kathmandu-gurkhas-removebg-preview.png"
+                      class="h-8"
+                      alt=""
+                    />
+
+                    <div>
+                      <h1 class="text-lg font-bold flex">Kathmandu Gorkhas</h1>
+                      <h1 class="text-zinc-600 flex justify-start text-sm">
+                        16.5 overs
+                      </h1>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="text-right text-2xl font-bold">116/4</div>
+                  <div class="text-zinc-500 text-sm">Run Rate:7.10</div>
+                </div>
+              </div>
+
+              <div class="bg-zinc-100 p-3 m-3 rounded-lg text-center">
+                <div class="font-semibold">
+                  <h1>Current Partnership</h1>
+                </div>
+                <div class="">
+                  <h1>M.Aalam(38*)&Karan(11*)</h1>
+                  <div>
+                    <h1>17 runs(15 balls)</h1>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="text-center bg-green-50 m-3 rounded p-2 flex justify-between"
+              >
+                <h1 class="font-semibold">Required:27 runs from 19 balls</h1>
+                <div class="font-bold text-green-600">
+                  <h1>RRR:7.6</h1>
+                </div>
+              </div>
+            </div>
+            <div class="m-2 border-2 p-4 rounded-lg shadow-lg">
+              <div class="text-2xl p-2 font-semibold pb-4">
+                <h1>Ball by Ball Commentary</h1>
+              </div>
+              <div
+                class="text-center hover:bg-slate-100 rounded-lg p-2 flex h-16"
+              >
+                <div
+                  class="flex bg-black rounded-full p-1 w-10 h-6 text-white text-sm justify-center items-center"
+                >
+                  <p>18.2</p>
+                </div>
+                <div>
+                  <div class="flex">
+                    <div class="font-semibold px-2 w-40">
+                      <span>Sharma to Malla</span>
+                    </div>
+                    <div
+                      class="bg-red-600 h-6 p-2 flex items-center rounded-full text-white"
+                    >
+                      Four
+                    </div>
+                  </div>
+                  <div class="pl-4 text-sm text-slate-500">
+                    Briliant cover drive for four!
+                  </div>
+                </div>
+              </div>
+              <div
+                class="text-center hover:bg-slate-100 rounded-lg p-2 flex h-16"
+              >
+                <div
+                  class="flex bg-black rounded-full p-1 w-10 h-6 text-white text-sm justify-center items-center"
+                >
+                  <p>18.1</p>
+                </div>
+                <div>
+                  <div class="flex">
+                    <div class="font-semibold px-2 w-40">
+                      <span>Sharma to Malla</span>
+                    </div>
+                    <div
+                      class="bg-gray-500 h-6 p-2 flex items-center rounded-full text-white"
+                    >
+                      One
+                    </div>
+                  </div>
+                  <div class="pl-4 text-sm text-slate-500">
+                    Single taken to mid-wicket
+                  </div>
+                </div>
+              </div>
+              <div
+                class="text-center hover:bg-slate-100 rounded-lg p-2 flex h-16"
+              >
+                <div
+                  class="flex bg-red-600 rounded-full p-1 w-10 h-6 text-white text-sm justify-center items-center"
+                >
+                  <p>17.6</p>
+                </div>
+                <div>
+                  <div class="flex">
+                    <div class="font-semibold px-2 w-40">
+                      <span>Mahato to Airee</span>
+                    </div>
+                    <div
+                      class="bg-red-600 h-6 p-2 flex items-center rounded-full text-white"
+                    >
+                      Six
+                    </div>
+                  </div>
+                  <div class="pl-4 text-sm text-slate-500">
+                    Massive hit over long-on!
+                  </div>
+                </div>
+              </div>
+              <div
+                class="text-center hover:bg-slate-100 rounded-lg p-2 flex h-16"
+              >
+                <div
+                  class="flex bg-black rounded-full p-1 w-10 h-6 text-white text-sm justify-center items-center"
+                >
+                  <p>17.5</p>
+                </div>
+                <div>
+                  <div class="flex">
+                    <div class="font-semibold px-2 w-40">
+                      <span>Mahato to Airee</span>
+                    </div>
+                    <div
+                      class="bg-black h-6 p-2 flex items-center rounded-full text-white"
+                    >
+                      Dot
+                    </div>
+                  </div>
+                  <div class="pl-4 text-sm text-slate-500">
+                    Pin-point yorker on the spot
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="border-2 shadow-lg rounded-lg m-2">
+              <div class="flex p-1 pl-8">
+                <div class="p-1">
+                  <i class="fa-solid fa-arrow-trend-up"></i>
+                </div>
+                <h1 class="p-1 text-xl font-bold">Win Predictor</h1>
+              </div>
+
+              <div class="p-4">
+                <div class="flex justify-between p-3">
+                  <h1>Kathmandu Kings</h1>
+                  <p class="text-green-600 font-bold">75%</p>
+                </div>
+                <div
+                  class="w-full bg-gray-300 rounded-full h-4 overflow-hidden"
+                >
+                  <div
+                    class="bg-green-600 h-4 rounded-full"
+                    style="width: 75%"
+                  ></div>
+                </div>
+                <div class="flex justify-between p-3">
+                  <h1>Pokhara Avengers</h1>
+                  <p class="text-red-600 font-bold">25%</p>
+                </div>
+                <div
+                  class="w-full bg-gray-300 rounded-full h-4 overflow-hidden"
+                >
+                  <div
+                    class="bg-red-600 h-4 rounded-full"
+                    style="width: 25%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="m-2 border-2 p-4 rounded-lg shadow-lg">
+              <div class="text-lg font-semibold">
+                <h1>Match Summary</h1>
+              </div>
+              <div class="flex">
+                <div class="w-1/2 p-1">
+                  <h1>Toss:</h1>
+                  <h1>Venue:</h1>
+                  <h1>Weather:</h1>
+                  <h1>Pitch:</h1>
+                </div>
+                <div class="p-1">
+                  <h1>Pokhara Avengers(Bat First)</h1>
+                  <h1>TU Cricket</h1>
+                  <h1>Clear,24 Degree Celsius</h1>
+                  <h1>Good for Batting</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- fixtures and results -->
+    <section id="matches" class="scroll-mt-24">
+      <div class="m-2 border-2 p-4 rounded-lg shadow-lg">
+        <div class="">
+          <div class="text-2xl font-bold text-center">
+            <h1>Fixtures & Results</h1>
+          </div>
+          <div class="text-center text-slate-500">
+            <h1>Stay Updated with match schedules and results</h1>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3">
+          <div class="border-2 m-4 rounded-lg hover:border-red-300">
+            <div class="flex justify-between p-3">
+              <div class="text-xs bg-zinc-200 w-20 rounded-xl p-1">
+                League Stage
+              </div>
+              <div class="flex gap-2">
+                <i class="fa-solid fa-calendar"></i>
+                <h1>16/01/2025</h1>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start m-2">
+              <div class="flex">
+                <div class="h-8 w-10 mx-2">
+                  <img
+                    src="./assets/team-logos/chitwan-rhinos.webp"
+                    class="rounded-full"
+                    alt="chitwan rhinos"
+                  />
+                </div>
+                <div class="text-xl font-semibold">Chitwan Rhinos</div>
+              </div>
+              <div
+                class="text-2xl font-bold text-slate-500 flex justify-center m-2"
+              >
+                VS
+              </div>
+
+              <div class="flex">
+                <div class="h-8 w-10 mx-2">
+                  <img
+                    src="./assets/team-logos/kathmandu-gurkhas-removebg-preview.png"
+                    class="rounded-lg"
+                    alt="kathmandu-gurkhas"
+                  />
+                </div>
+                <div class="text-xl font-semibold m-1">Kathmandu Gurkhas</div>
+              </div>
+            </div>
+            <div class="border text-center p-2">
+              <div>
+                <i class="fa-solid fa-clock"></i>
+                <h1>14:00 NPT</h1>
+              </div>
+              <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <h1>TU Cricket Groud,Kritipur</h1>
+              </div>
+              <div>
+                <button
+                  class="hover:text-primary bg-gradient-to-r from-red-700 to-blue-600 p-2 w-64 m-2 text-white rounded-lg"
+                >
+                  Set Remainder
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="border-2 m-4 rounded-lg hover:border-red-300">
+            <div class="flex justify-between p-3">
+              <div class="text-xs bg-zinc-200 w-20 rounded-xl p-1">
+                League Stage
+              </div>
+              <div class="flex gap-2">
+                <i class="fa-solid fa-calendar"></i>
+                <h1>17/01/2025</h1>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start m-2">
+              <div class="flex">
+                <div class="h-8 w-10 mx-2">
+                  <img
+                    src="./assets/team-logos/biratnagar-kings.png"
+                    class="rounded-full"
+                    alt="biratnagar kings"
+                  />
+                </div>
+                <div class="text-xl font-semibold">Biratnagar Kings</div>
+              </div>
+              <div
+                class="text-2xl font-bold text-slate-500 flex justify-center m-2"
+              >
+                VS
+              </div>
+
+              <div class="flex">
+                <div class="h-8 w-10 mx-2">
+                  <img
+                    src="./assets/team-logos/sudurpaschim-royals.webp"
+                    class="rounded-lg"
+                    alt="Sudurpaschim Royals"
+                  />
+                </div>
+                <div class="text-xl font-semibold m-1">Sudurpaschim Royals</div>
+              </div>
+            </div>
+            <div class="border text-center p-2">
+              <div>
+                <i class="fa-solid fa-clock"></i>
+                <h1>14:00 NPT</h1>
+              </div>
+              <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <h1>TU Cricket Groud,Kritipur</h1>
+              </div>
+              <div>
+                <button
+                  class="hover:text-primary bg-gradient-to-r from-red-700 to-blue-600 p-2 w-64 m-2 text-white rounded-lg"
+                >
+                  Set Remainder
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="border-2 m-4 rounded-lg hover:border-red-300">
+            <div class="flex justify-between p-3">
+              <div class="text-xs bg-zinc-200 w-20 rounded-xl p-1">
+                League Stage
+              </div>
+              <div class="flex gap-2">
+                <i class="fa-solid fa-calendar"></i>
+                <h1>18/01/2025</h1>
+              </div>
+            </div>
+            <div class="flex flex-col justify-start m-2">
+              <div class="flex">
+                <div class="h-8 w-10 mx-2">
+                  <img
+                    src="./assets/team-logos/janakpur-bolts.webp"
+                    class="rounded-full"
+                    alt="Janakpur Bolts"
+                  />
+                </div>
+                <div class="text-xl font-semibold">Janakpur Bolts</div>
+              </div>
+              <div
+                class="text-2xl font-bold text-slate-500 flex justify-center m-2"
+              >
+                VS
+              </div>
+
+              <div class="flex">
+                <div class="h-8 w-10 mx-2">
+                  <img
+                    src="./assets/team-logos/lumbini-lions.webp"
+                    class="rounded-full"
+                    alt="Lumbini Lions"
+                  />
+                </div>
+                <div class="text-xl font-semibold m-1">Lumbini Lions</div>
+              </div>
+            </div>
+            <div class="border text-center p-2">
+              <div>
+                <i class="fa-solid fa-clock"></i>
+                <h1>14:00 NPT</h1>
+              </div>
+              <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <h1>TU Cricket Groud,Kritipur</h1>
+              </div>
+              <div>
+                <button
+                  class="hover:text-primary bg-gradient-to-r from-red-700 to-blue-600 p-2 w-64 m-2 text-white rounded-lg"
+                >
+                  Set Remainder
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- points table -->
+    <section id="stats" class="scroll-mt-24">
+      <div class="md:hidden">
+        <div class="m-6">
+          <div class="text-3xl font-bold text-center">
+            <h1>Points Table</h1>
+          </div>
+          <div class="text-lg text-zinc-500 text-center">
+            <h3>Current Standings in the Nepal Premier League</h3>
+          </div>
+        </div>
+        <div>
+          <div class="m-2 border-2 rounded-lg shadow-lg">
+            <div
+              class="p-4 text-center rounded-lg text-white text-2xl font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 ..."
+            >
+              <h1>League Standings</h1>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto bg-green-100 border-2 border-green-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>1</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 rounded-full m-2">
+                    <img
+                      src="./assets/team-logos/kathmandu-gurkhas-removebg-preview.png"
+                      alt="ktm gurkhas"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold">Kathmadu Gurkhas</div>
+                    <div
+                      class="text-sm font-semibold hover:bg-black w-20 h-6 text-center bg-green-500 text-white rounded-xl"
+                    >
+                      Qualified
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">12</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">6</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">2</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">+1.25</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto bg-green-100 border-2 border-green-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>2</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 rounded-full m-2">
+                    <img
+                      src="./assets/team-logos/janakpur-bolts.webp"
+                      alt="janakpur bolts"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold">Janakpur Bolts</div>
+                    <div
+                      class="text-sm font-semibold hover:bg-black w-20 h-6 text-center bg-green-500 text-white rounded-xl"
+                    >
+                      Qualified
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">10</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">5</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">3</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">+0.85</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto bg-green-100 border-2 border-green-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>3</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 rounded-full m-2">
+                    <img
+                      src="./assets/team-logos/pokhara-avengers-copy-removebg-preview.png"
+                      alt="Pokhara Avengers"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold">Pokhara Avengers</div>
+                    <div
+                      class="text-sm font-semibold hover:bg-black w-20 h-6 text-center bg-green-500 text-white rounded-xl"
+                    >
+                      Qualified
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">10</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">5</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">3</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">+0.44</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto bg-green-100 border-2 border-green-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>4</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 m-2">
+                    <img
+                      src="./assets/team-logos/chitwan-rhinos.webp"
+                      class="rounded-full"
+                      alt="Chitwan Rhinos"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold">Chitwan Rhinos</div>
+                    <div
+                      class="text-sm font-semibold hover:bg-black w-20 h-6 text-center bg-green-500 text-white rounded-xl"
+                    >
+                      Qualified
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">8</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">4</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">4</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">-0.24</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto border-2 border-brown-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>5</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 m-2">
+                    <img
+                      src="./assets/team-logos/lumbini-lions.webp"
+                      class="rounded-full"
+                      alt="Lumbini Lions"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold pt-3">Lumbini Lions</div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">6</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">3</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">5</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">-1.25</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto border-2 border-brown-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>6</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 m-2">
+                    <img
+                      src="./assets/team-logos/sudurpaschim-royals.webp"
+                      class="rounded-full"
+                      alt="Sudurpaschim Royals"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold pt-3">
+                      Sudurpaschim Royals
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">6</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">3</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">5</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">-2.78</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto border-2 border-brown-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>7</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 m-2">
+                    <img
+                      src="./assets/team-logos/biratnagar-kings.png"
+                      class="rounded-full"
+                      alt="Biratnagar Kings"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold pt-3">Biratnagar Kings</div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">4</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">2</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">6</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">-1.25</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  W
+                </div>
+              </div>
+            </div>
+            <div
+              class="my-4 mx-4 p-4 h-48 w-auto border-2 border-brown-400 rounded-lg"
+            >
+              <div class="flex justify-between">
+                <div class="text-3xl font-semibold">
+                  <h1>8</h1>
+                </div>
+
+                <div class="flex">
+                  <div class="h-8 w-10 m-2">
+                    <img
+                      src="./assets/team-logos/karnali-yaks.webp"
+                      class="rounded-full"
+                      alt="Karnali Yaks"
+                    />
+                  </div>
+                  <div>
+                    <div class="text-xl font-bold pt-3">Karnali Yaks</div>
+                  </div>
+                </div>
+                <div class="flex flex-col">
+                  <div class="text-2xl font-semibold text-end">2</div>
+                  <div class="text-slate-600">Points</div>
+                </div>
+              </div>
+              <div class="flex justify-between pl-16 pt-4 text-center">
+                <div>
+                  <h1 class="text-lg">8</h1>
+                  <h3 class="text-zinc-700">Matches</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-green-600">1</h1>
+                  <h3 class="text-zinc-700">Won</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">7</h1>
+                  <h3 class="text-zinc-700">Lost</h3>
+                </div>
+                <div>
+                  <h1 class="text-lg text-red-600">-6.78</h1>
+                  <h3 class="text-zinc-700">NRR</h3>
+                </div>
+              </div>
+              <div
+                class="text-center flex justify-center m-1 text-white font-semibold"
+              >
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+                <div
+                  class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                >
+                  L
+                </div>
+              </div>
+            </div>
+            <div class="text-center flex justify-center items-center p-2">
+              <h1
+                class="px-2 text-md text-center text-white font-semibold bg-green-600 rounded-full h-6 mt-1"
+              >
+                Q
+              </h1>
+              <h1 class="font-semibold p-2 m-2">Qualified for Playoff</h1>
+              <h1 class="h-4 w-4 rounded-full bg-green-600"></h1>
+              <h1 class="font-semibold p-2 m-2">Win</h1>
+              <h1 class="h-4 w-4 rounded-full bg-red-600"></h1>
+              <h1 class="font-semibold p-2 m-2">Loss</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="hidden md:block m-2 border-2 rounded-lg shadow-lg">
+          <table
+            class="border border-gray-300 rounded-lg shadow-lg bg-white w-full"
+          >
+            <div class="m-6">
+              <div class="text-3xl font-bold text-center">
+                <h1>Points Table</h1>
+              </div>
+              <div class="text-lg text-zinc-500 text-center">
+                <h3>Current Standings in the Nepal Premier League</h3>
+              </div>
+            </div>
+            <div
+              class="bg-gradient-to-r from-red-700 to-blue-600 text-white h-12 text-3xl p-12 rounded-lg font-semibold flex justify-center items-center"
+            >
+              League Standings
+            </div>
+            <tbody>
+              <tr class="font-semibold bg-zinc-100">
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="px-2">Position</h1>
+                  </div>
+                </td>
+                <td class="text-center">Teams</td>
+                <td class="px-6 py-4 border-t font-semibold">M</td>
+                <td class="px-6 py-4 border-t">W</td>
+                <td class="px-6 py-4 border-t">L</td>
+                <td class="px-6 py-4 border-t">NRR</td>
+                <td class="px-6 py-4 border-t">Pts</td>
+                <td class="px-6 py-4 border-t text-center">Form</td>
+              </tr>
+              <tr class="hover:bg-green-100 border">
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">1</h1>
+                    <h1
+                      class="px-2 text-md text-center text-white font-semibold bg-green-600 rounded-full h-6 mt-1"
+                    >
+                      Q
+                    </h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/kathmandu-gurkhas-removebg-preview.png"
+                    class="h-12 w-10"
+                    alt="kathmadu gurkhas"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Kathmandu Gurkhas</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  6
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">2</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  +1.25
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">12</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr class="hover:bg-green-100">
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">2</h1>
+                    <h1
+                      class="px-2 text-md text-center text-white font-semibold bg-green-600 rounded-full h-6 mt-1"
+                    >
+                      Q
+                    </h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/janakpur-bolts.webp"
+                    class="h-10 w-12"
+                    alt="Janakpur Bolt"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Janakpur Bolts</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  5
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">3</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  +0.85
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">10</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr class="hover:bg-green-100">
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">3</h1>
+                    <h1
+                      class="px-2 text-md text-center text-white font-semibold bg-green-600 rounded-full h-6 mt-1"
+                    >
+                      Q
+                    </h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/pokhara-avengers-copy-removebg-preview.png"
+                    class="h-10 w-12"
+                    alt="Pokhara Avengers"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Pokhara Avengers</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  5
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">3</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  +0.44
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">10</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr class="hover:bg-green-100">
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">4</h1>
+                    <h1
+                      class="px-2 text-md text-center text-white font-semibold bg-green-600 rounded-full h-6 mt-1"
+                    >
+                      Q
+                    </h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/chitwan-rhinos.webp"
+                    class="h-10 w-10 rounded-full"
+                    alt="Pokhara Avengers"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Chitwan Rhinos</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  4
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">4</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  +0.24
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">8</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">5</h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/lumbini-lions.webp"
+                    class="h-10 w-10 rounded-full"
+                    alt="Lumbini Lions"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Lumbini Lions</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  3
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">5</td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">
+                  -1.25
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">6</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">6</h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/sudurpaschim-royals.webp"
+                    class="h-10 w-10 rounded-full"
+                    alt="Lumbini Lions"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Sudurpaschim Royals</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  3
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">5</td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">
+                  -2.78
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">6</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">7</h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/biratnagar-kings.png"
+                    class="h-10 w-10 rounded-full"
+                    alt="Biratnagar Kings"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Biratnagar Kings</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  2
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">6</td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">
+                  -1.25
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">4</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-green-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        W
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="pl-6 py-4">
+                  <div class="flex">
+                    <h1 class="text-2xl font-bold">8</h1>
+                  </div>
+                </td>
+                <td class="py-4 border-t flex">
+                  <img
+                    src="./assets/team-logos/karnali-yaks.webp"
+                    class="h-10 w-10 rounded-full"
+                    alt="Karnali Yaks"
+                  />
+                  <h1 class="p-2 text-lg font-semibold">Karnali Yaks</h1>
+                </td>
+                <td class="px-6 py-4 border-t font-semibold">8</td>
+                <td class="px-6 py-4 border-t text-green-600 font-semibold">
+                  1
+                </td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">7</td>
+                <td class="px-6 py-4 border-t text-red-600 font-semibold">
+                  -6.78
+                </td>
+                <td class="px-6 py-4 border-t font-bold text-lg">2</td>
+                <td class="px-6 py-4 border-t font-semibold">
+                  <div class="">
+                    <div
+                      class="text-center flex justify-center m-1 text-white font-semibold"
+                    >
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                      <div
+                        class="text bg-red-600 rounded-full h-6 w-6 text-center m-1"
+                      >
+                        L
+                      </div>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="text-center flex justify-center items-center p-2">
+            <h1
+              class="px-4 text-md text-center text-white font-semibold bg-green-600 rounded-full h-6 mt-1"
+            >
+              Q
+            </h1>
+            <h1 class="font-semibold p-2 m-2">Qualified for Playoff</h1>
+            <h1 class="h-4 w-4 rounded-full bg-green-600"></h1>
+            <h1 class="font-semibold p-2 m-2">Win</h1>
+            <h1 class="h-4 w-4 rounded-full bg-red-600"></h1>
+            <h1 class="font-semibold p-2 m-2">Loss</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- teams and players -->
+    <section id="teams" class="scroll-mt-24">
+      <div class="text-center mt-24 m-12">
+        <div class="text-4xl font-bold">Teams & Players</div>
+        <div class="text-slate-600 text-lg">
+          Meet the eight franchises competing for the NPL glory
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4">
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/kathmandu-gurkhas-removebg-preview.png"
+                class="h-16 w-16"
+                alt="Kathmadu Gurkhas"
+              />
+            </div>
+            <div class="text-xl font-semibold">Kathmadu Gurkhas</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Troops that embody the strength of the capital and the spirit of
+                the Gurkhas.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Karan Kc</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Monty Desai</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/janakpur-bolts.webp"
+                class="h-16 w-20"
+                alt="Janakpur Bolts"
+              />
+            </div>
+            <div class="text-xl font-semibold">Janakpur Bolts</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Janakpur Bolts, led by Anil Sah, represent Madhesh Province in
+                the NPL.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Anil Shah</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Pubudu Dasanayake</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">1 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/biratnagar-kings.png"
+                class="h-16 w-16"
+                alt="Biratnagar Kings"
+              />
+            </div>
+            <div class="text-xl font-semibold">Biratnagar Kings</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Biratnagar Kings strike with power and precision, led by star
+                spinner Sandeep Lamichhane.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Sandip Lamichhane</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Kevin O’Brien</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/chitwan-rhinos.webp"
+                class="h-16 w-16 rounded-full"
+                alt="Chitwan Rhinos"
+              />
+            </div>
+            <div class="text-xl font-semibold">Chitwan Rhinos</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Chitwan Rhinos are fierce and unstoppable, charging forward with
+                the heart of a warrior.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Kushal Malla</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Kalam Ali</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/pokhara-avengers-copy-removebg-preview.png"
+                class="h-16 w-16 rounded-full"
+                alt="Pokhara Avengers"
+              />
+            </div>
+            <div class="text-xl font-semibold">Pokhara Avengers</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Pokhara Avengers strike fast and fearless, turning every match
+                into an action-packed battle.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Kushal Burtel</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Rajiv Kumar</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/karnali-yaks.webp"
+                class="h-16 w-16 rounded-full"
+                alt="Karnali Yaks"
+              />
+            </div>
+            <div class="text-xl font-semibold">Karnali Yaks</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Karnali Yaks charge with strength and resilience, embodying the
+                spirit of the mountains.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Sompal Kami</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Gyanendra Malla</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/sudurpaschim-royals.webp"
+                class="h-16 w-16 rounded-full"
+                alt="Sudurpaschim Royals"
+              />
+            </div>
+            <div class="text-xl font-semibold">Sudurpaschim Royals</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Sudurpaschim Royals reign with power and pride, dominating the
+                field with unmatched courage.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Dipendra Airee</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Jagat Tamata</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="md:m-2 md:p-2 transform transition-transform duration-500 hover:-translate-y-2 m-6 border-2 p-4 rounded-lg hover:border-red-300"
+        >
+          <div class="flex justify-center items-center flex-col">
+            <div>
+              <img
+                src="./assets/team-logos/lumbini-lions.webp"
+                class="h-16 w-16 rounded-full"
+                alt="Lumbini Lions"
+              />
+            </div>
+            <div class="text-xl font-semibold">Lumbini Lions</div>
+            <div class="px-4 text-zinc-500 text-center">
+              <p>
+                Lumbini Lions roar with determination, leading every game with
+                courage and spirit.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Captain:</div>
+              <div class="font-semibold">Rohit Poudel</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Coach:</div>
+              <div class="font-semibold">Shakti Gauchan</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800">Home Ground:</div>
+              <div class="font-semibold">TU Ground</div>
+            </div>
+            <div class="flex justify-between px-2">
+              <div class="text-zinc-800 flex p-2">
+                <div class="p-1"><i class="fa-solid fa-trophy"></i></div>
+                <h1 class="p-1">0 Title</h1>
+              </div>
+              <div class="font-semibold flex p-2">
+                <div class="p-1"><i class="fa-solid fa-people-group"></i></div>
+                <h1 class="p-1">18 Players</h1>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div
+              class="hover:text-orange-400 text-center bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 p-2 rounded-lg text-white font-semibold"
+            >
+              <button>View Squad</button>
+            </div>
+            <div class="text-center p-2 border-2 rounded-lg m-1 font-semibold">
+              <button>Team Stats</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- star players -->
+    <section>
+      <div class="text-center mt-20 m-12">
+        <div class="text-3xl font-bold">Star Players</div>
+        <div class="text-lg text-slate-600 m-2">
+          Top Performers of this season
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4">
+        <div
+          class="text-center border-2 shadow-lg m-4 p-4 rounded-lg flex flex-col items-center justify-center"
+        >
+          <div class="rounded-full bg-slate-300 text-center h-16 w-16">
+            <div
+              class="flex items-center justify-center pt-4 text-yellow-500 text-3xl font-bold"
+            >
+              <i class="fa-regular fa-star"></i>
+            </div>
+          </div>
+          <div class="font-bold text-lg p-2">Rohit Poudel</div>
+          <div class="text-zinc-500">Lumbini Lions</div>
+          <div class="border-2 p-1 text-xs rounded-full font-semibold">
+            Batsman
+          </div>
+          <div class="p-1">
+            <span>Runs:</span>
+            <span class="font-bold">378</span>
+          </div>
+          <div>
+            <span>Average:</span>
+            <span class="font-bold">40.67</span>
+          </div>
+        </div>
+        <div
+          class="text-center border-2 shadow-lg m-4 p-4 rounded-lg flex flex-col items-center justify-center"
+        >
+          <div class="rounded-full bg-slate-300 text-center h-16 w-16">
+            <div
+              class="flex items-center justify-center pt-4 text-yellow-500 text-3xl font-bold"
+            >
+              <i class="fa-regular fa-star"></i>
+            </div>
+          </div>
+          <div class="font-bold text-lg p-2">Sandip Lamichhane</div>
+          <div class="text-zinc-500">Biratnagar Kings</div>
+          <div class="border-2 p-1 text-xs rounded-full font-semibold">
+            Bowler
+          </div>
+          <div class="p-1">
+            <span>Wickets:</span>
+            <span class="font-bold">12</span>
+          </div>
+          <div>
+            <span>Economy:</span>
+            <span class="font-bold">4.7</span>
+          </div>
+        </div>
+        <div
+          class="text-center border-2 shadow-lg m-4 p-4 rounded-lg flex flex-col items-center justify-center"
+        >
+          <div class="rounded-full bg-slate-300 text-center h-16 w-16">
+            <div
+              class="flex items-center justify-center pt-4 text-yellow-500 text-3xl font-bold"
+            >
+              <i class="fa-regular fa-star"></i>
+            </div>
+          </div>
+          <div class="font-bold text-lg p-2">Kushal Burtel</div>
+          <div class="text-zinc-500">Pokhara Avengers</div>
+          <div class="border-2 p-1 text-xs rounded-full font-semibold">
+            Batsman
+          </div>
+          <div class="p-1">
+            <span>Runs:</span>
+            <span class="font-bold">312</span>
+          </div>
+          <div>
+            <span>Average:</span>
+            <span class="font-bold">34.89</span>
+          </div>
+        </div>
+        <div
+          class="text-center border-2 shadow-lg m-4 p-4 rounded-lg flex flex-col items-center justify-center"
+        >
+          <div class="rounded-full bg-slate-300 text-center h-16 w-16">
+            <div
+              class="flex items-center justify-center pt-4 text-yellow-500 text-3xl font-bold"
+            >
+              <i class="fa-regular fa-star"></i>
+            </div>
+          </div>
+          <div class="font-bold text-lg p-2">Dipendra Airee</div>
+          <div class="text-zinc-500">Sudurpaschim Royals</div>
+          <div class="border-2 p-1 text-xs rounded-full font-semibold">
+            All-rounder
+          </div>
+          <div class="p-1">
+            <span>Runs:</span>
+            <span class="font-bold">245</span>
+          </div>
+          <div>
+            <span>Wickets:</span>
+            <span class="font-bold">10</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- stay updated with NPL news -->
+    <section>
+      <div class="m-4 md:m-12">
+        <div
+          class="text-center bg-gradient-to-r from-orange-100 to-blue-100 border-2 border-orange-300 mt-6 p-2 rounded-lg shadow-lg"
+        >
+          <div>
+            <div class="text-2xl font-bold mt-4">
+              Stay Updated with NPL News
+            </div>
+            <div class="text-gray-600">
+              Get the latest match reports,player interviews,and tournament
+              updates delivered to your inbox.
+            </div>
+          </div>
+          <div
+            class="mb-8 mt-4 flex flex-col md:flex-row items-center justify-center"
+          >
+            <input
+              type="email"
+              placeholder="Enter your Email"
+              class="p-2 rounded-lg border-2 md:w-96"
+            />
+            <div
+              class="md:w-96 text-white text-lg bg-gradient-to-r from-red-700 to-blue-600 w-48 m-2 p-2 rounded-lg hover:from-red-600 hover:via-pink-600 hover:to-blue-600"
+            >
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- fan zone section -->
+    <section class="bg-gradient-to-r from-red-50 to-blue-100 pb-4 scroll-mt-24" id="fanzone" >
+      <div class="text-center pt-8 pb-6">
+        <div class="text-4xl font-bold">Fan Zone</div>
+        <div class="text-lg text-slate-700">
+          Engage ,predict ,and compete with fellow NPL fans
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-3">
+        <div>
+          <div class="border-2 border-orange-600 m-8 rounded-lg">
+            <div
+              class="rounded-md bg-gradient-to-r from-red-600 via-pink-600 to-blue-600 flex p-4"
+            >
+              <div class="text-lg"><i class="fa-solid fa-chart-pie"></i></div>
+              <div class="text-xl font-semibold text-white pl-4">Fan Poll</div>
+            </div>
+            <div>
+              <div class="p-4 font-bold">
+                Who will win the NPL 2025 championship?
+              </div>
+              <div>
+                <div class="p-2 flex justify-between">
+                  <div>Kathmandu Gurkhas</div>
+                  <div>35%</div>
+                </div>
+                <div class="mb-2 mx-2 flex">
+                  <div
+                    class="w-full bg-gray-300 rounded-full h-4 overflow-hidden"
+                  >
+                    <div
+                      class="bg-black h-4 rounded-full"
+                      style="width: 35%"
+                    ></div>
+                  </div>
+                  <div
+                    class="text-sm px-4 mx-1 bg-black text-white hover:text-orange-300 rounded-xl"
+                  >
+                    <button>Vote</button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="p-2 flex justify-between">
+                  <div>Pokhara Avengers</div>
+                  <div>30%</div>
+                </div>
+                <div class="mb-2 mx-2 flex">
+                  <div
+                    class="w-full bg-gray-300 rounded-full h-4 overflow-hidden"
+                  >
+                    <div
+                      class="bg-black h-4 rounded-full"
+                      style="width: 30%"
+                    ></div>
+                  </div>
+                  <div
+                    class="text-sm px-4 mx-1 bg-black text-white hover:text-orange-300 rounded-xl"
+                  >
+                    <button>Vote</button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="p-2 flex justify-between">
+                  <div>Janakpur Bolts</div>
+                  <div>20%</div>
+                </div>
+                <div class="mb-2 mx-2 flex">
+                  <div
+                    class="w-full bg-gray-300 rounded-full h-4 overflow-hidden"
+                  >
+                    <div
+                      class="bg-black h-4 rounded-full"
+                      style="width: 20%"
+                    ></div>
+                  </div>
+                  <div
+                    class="text-sm px-4 mx-1 bg-black text-white hover:text-orange-300 rounded-xl"
+                  >
+                    <button>Vote</button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="p-2 flex justify-between">
+                  <div>Sudurpaschim Royals</div>
+                  <div>15%</div>
+                </div>
+                <div class="mb-2 mx-2 flex">
+                  <div
+                    class="w-full bg-gray-300 rounded-full h-4 overflow-hidden"
+                  >
+                    <div
+                      class="bg-black h-4 rounded-full"
+                      style="width: 15%"
+                    ></div>
+                  </div>
+                  <div
+                    class="text-sm px-4 mx-1 bg-black text-white hover:text-orange-300 rounded-xl"
+                  >
+                    <button>Vote</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="m-8 shadow-lg rounded-lg bg-slate-100 pb-4">
+            <div class="flex mx-8">
+              <div class="p-2">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+              </div>
+              <div class="p-2 text-xl font-bold">Match Predictions</div>
+            </div>
+            <div class="p-4 m-6 bg-slate-200 rounded-lg">
+              <div class="flex justify-between">
+                <div class="font-bold">CTR VS LBL</div>
+                <div
+                  class="text-sm border-1 rounded-full bg-white font-semibold px-2"
+                >
+                  Tomorrow
+                </div>
+              </div>
+              <div class="flex justify-between m-2">
+                <div>Team 1 to Win</div>
+                <div>65%</div>
+              </div>
+              <div class="mb-2 mx-2 flex">
+                <div
+                  class="rounded-lg w-full bg-gray-300 rounded-full h-2 overflow-hidden"
+                >
+                  <div
+                    class="bg-black h-2 rounded-full"
+                    style="width: 65%"
+                  ></div>
+                </div>
+              </div>
+              <div class="flex justify-between m-2">
+                <div>Team 2 to Win</div>
+                <div>35%</div>
+              </div>
+              <div class="mb-2 mx-2 flex">
+                <div
+                  class="rounded-lg w-full bg-gray-300 rounded-full h-2 overflow-hidden"
+                >
+                  <div
+                    class="bg-black h-2 rounded-full"
+                    style="width: 35%"
+                  ></div>
+                </div>
+              </div>
+              <div class="text-sm text-slate-600">2889 predictions</div>
+              <div
+                class="text-white text-center bg-gradient-to-r from-red-700 to-blue-600 p-2 mt-4 rounded-lg"
+              >
+                <button>Make Prediction</button>
+              </div>
+            </div>
+            <div class="p-4 m-6 bg-slate-200 rounded-lg">
+              <div class="flex justify-between">
+                <div class="font-bold">JKB VS SPR</div>
+                <div
+                  class="text-sm border-1 rounded-full bg-white font-semibold px-2 border"
+                >
+                  Jan 5
+                </div>
+              </div>
+              <div class="flex justify-between m-2">
+                <div>Team 1 to Win</div>
+                <div>52%</div>
+              </div>
+              <div class="mb-2 mx-2 flex">
+                <div
+                  class="rounded-lg w-full bg-gray-300 rounded-full h-2 overflow-hidden"
+                >
+                  <div
+                    class="bg-black h-2 rounded-full"
+                    style="width: 52%"
+                  ></div>
+                </div>
+              </div>
+              <div class="flex justify-between m-2">
+                <div>Team 2 to Win</div>
+                <div>46%</div>
+              </div>
+              <div class="mb-2 mx-2 flex">
+                <div
+                  class="rounded-lg w-full bg-gray-300 rounded-full h-2 overflow-hidden"
+                >
+                  <div
+                    class="bg-black h-2 rounded-full"
+                    style="width: 46%"
+                  ></div>
+                </div>
+              </div>
+              <div class="text-sm text-slate-600">2278 predictions</div>
+              <div
+                class="text-white text-center bg-gradient-to-r from-red-700 to-blue-600 p-2 mt-4 rounded-lg"
+              >
+                <button>Make Prediction</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="mx-8 bg-white rounded-lg pb-4">
+            <div class="mx-8 flex p-2 text-lg">
+              <div>
+                <i class="fa-regular fa-star"></i>
+              </div>
+              <div class="font-semibold px-2 text-2xl">Cricket Quizzes</div>
+            </div>
+            <div
+              class="border mx-8 rounded-lg p-4 border-black hover:shadow-lg"
+            >
+              <div class="flex justify-between">
+                <div class="font-semibold">NPL History Quiz</div>
+                <div
+                  class="text-sm bg-zinc-200 px-2 rounded-full font-semibold"
+                >
+                  Medium
+                </div>
+              </div>
+              <div class="text-sm text-gray-800">
+                Test your knowledge about Nepal Premier League
+              </div>
+              <div class="flex mt-3 justify-between text-sm text-slate-600">
+                <div>15 Questions</div>
+                <div>5420 Participants</div>
+              </div>
+              <div class="flex my-2 justify-between">
+                <div class="text-green-600">100 Points</div>
+                <div class="bg-black text-white rounded-lg px-2 py-1 text-sm">
+                  <button>Start Quiz</button>
+                </div>
+              </div>
+            </div>
+            <div
+              class="m-4 border mx-8 rounded-lg p-4 border-black hover:shadow-lg"
+            >
+              <div class="flex justify-between">
+                <div class="font-semibold">Player Stats Challenge</div>
+                <div
+                  class="text-white text-sm bg-red-600 px-2 rounded-full font-semibold"
+                >
+                  Hard
+                </div>
+              </div>
+              <div class="text-sm text-gray-800">
+                How well do you know player statistics?
+              </div>
+              <div class="flex mt-3 justify-between text-sm text-slate-600">
+                <div>10 Questions</div>
+                <div>2278 Participants</div>
+              </div>
+              <div class="flex my-2 justify-between">
+                <div class="text-green-600">150 Points</div>
+                <div class="bg-black text-white rounded-lg px-2 py-1 text-sm">
+                  <button>Start Quiz</button>
+                </div>
+              </div>
+            </div>
+            <div
+              class="m-4 border mx-8 rounded-lg p-4 border-black hover:shadow-lg"
+            >
+              <div class="flex justify-between">
+                <div class="font-semibold">Team Trivia</div>
+                <div
+                  class="text-white text-sm bg-black px-2 rounded-full font-semibold"
+                >
+                  Easy
+                </div>
+              </div>
+              <div class="text-sm text-gray-800">
+                How well do you know player statistics?
+              </div>
+              <div class="flex mt-3 justify-between text-sm text-slate-600">
+                <div>12 Questions</div>
+                <div>1490 Participants</div>
+              </div>
+              <div class="flex my-2 justify-between">
+                <div class="text-green-600">75 Points</div>
+                <div class="bg-black text-white rounded-lg px-2 py-1 text-sm">
+                  <button>Start Quiz</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="m-4 pt-6 mx-8 rounded-lg p-2 text-white text-center bg-gradient-to-r from-yellow-500 to-orange-600"
+          >
+            <div class="text-5xl">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div class="text-xl font-semibold">Join Fantasy League</div>
+            <div class="p-2">
+              Create your team and compete for amazing prizes!
+            </div>
+            <div class="p-1">Prize Pool:Rs. 5,00,000</div>
+            <div>Players Joined:45,678</div>
+            <div>
+              <button
+                class="bg-white text-orange-600 p-1 px-2 rounded-lg m-4 font-semibold hover:bg-slate-100"
+              >
+                Create Team Now
+              </button>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mx-8 rounded-lg p-2 pt-4 m-4 bg-white">
+            <div class="flex px-4">
+              <div class="text-xl"><i class="fa-solid fa-trophy"></i></div>
+              <div class="px-4 text-2xl font-semibold">Fantasy Leaderboard</div>
+            </div>
+            <div
+              class="flex justify-between bg-yellow-100 border-2 border-yellow-200 p-2 m-4 rounded-lg"
+            >
+              <div class="flex">
+                <div
+                  class="p-2 text-white text-lg bg-yellow-500 rounded-full h-8 w-8 flex items-center justify-center font-semibold m-2"
+                >
+                  1
+                </div>
+                <div>
+                  <div class="font-semibold">CricketMaster4567</div>
+                  <div class="text-sm text-zinc-600">Dream Crushers</div>
+                </div>
+              </div>
+              <div>
+                <div class="font-semibold">2,847</div>
+                <div class="text-sm text-zinc-600">Points</div>
+              </div>
+            </div>
+            <div
+              class="flex justify-between bg-yellow-100 border-2 border-yellow-200 p-2 m-4 rounded-lg"
+            >
+              <div class="flex">
+                <div
+                  class="p-2 text-white text-lg bg-gray-500 rounded-full h-8 w-8 flex items-center justify-center font-semibold m-2"
+                >
+                  2
+                </div>
+                <div>
+                  <div class="font-semibold">NPLFantastic</div>
+                  <div class="text-sm text-zinc-600">Victory Squad</div>
+                </div>
+              </div>
+              <div>
+                <div class="font-semibold">2,589</div>
+                <div class="text-sm text-zinc-600">Points</div>
+              </div>
+            </div>
+            <div
+              class="flex justify-between bg-yellow-100 border-2 border-yellow-200 p-2 m-4 rounded-lg"
+            >
+              <div class="flex">
+                <div
+                  class="p-2 text-white text-lg bg-red-600 rounded-full h-8 w-8 flex items-center justify-center font-semibold m-2"
+                >
+                  3
+                </div>
+                <div>
+                  <div class="font-semibold">StatGuru</div>
+                  <div class="text-sm text-zinc-600">Analytics FC</div>
+                </div>
+              </div>
+              <div>
+                <div class="font-semibold">2,089</div>
+                <div class="text-sm text-zinc-600">Points</div>
+              </div>
+            </div>
+            <div class="flex justify-between bg-zinc-100 p-2 m-4 rounded-lg">
+              <div class="flex">
+                <div
+                  class="p-2 text-lg bg-slate-300 rounded-full h-8 w-8 flex items-center justify-center font-semibold m-1"
+                >
+                  4
+                </div>
+                <div>
+                  <div class="font-semibold">BoundaryKing</div>
+                  <div class="text-sm text-zinc-600">Six Hitters</div>
+                </div>
+              </div>
+              <div>
+                <div class="font-semibold">2,078</div>
+                <div class="text-sm text-zinc-600">Points</div>
+              </div>
+            </div>
+            <div class="flex justify-between bg-zinc-100 p-2 m-4 rounded-lg">
+              <div class="flex">
+                <div
+                  class="p-2 text-lg bg-slate-300 rounded-full h-8 w-8 flex items-center justify-center font-semibold m-1"
+                >
+                  5
+                </div>
+                <div>
+                  <div class="font-semibold">SpinWizard</div>
+                  <div class="text-sm text-zinc-600">Spinners</div>
+                </div>
+              </div>
+              <div>
+                <div class="font-semibold">2,003</div>
+                <div class="text-sm text-zinc-600">Points</div>
+              </div>
+            </div>
+            <div
+              class="text-center border-2 rounded-lg bg-slate-200 border border-slate-300 py-1 mx-4 hover:bg-slate-300"
+            >
+              <button>View Full Leaderboard</button>
+            </div>
+          </div>
+          <div class="mx-8 rounded-lg p-2 pt-4 m-4 bg-white">
+            <div class="flex p-4">
+              <div class="text-lg">
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <div class="px-4 text-2xl font-semibold">Fan Engagement</div>
+            </div>
+            <div class="text-center text-3xl font-bold text-red-600">2.5M+</div>
+            <div class="text-center text-sm text-slate-700">Active Fans</div>
+            <div class="flex justify-around pt-6">
+              <div>
+                <div class="font-bold text-2xl">156K</div>
+                <div class="text-sm text-slate-700">Poll Votes</div>
+              </div>
+              <div>
+                <div class="font-bold text-2xl">89K</div>
+                <div class="text-sm text-slate-700">Predictions</div>
+              </div>
+            </div>
+            <div class="flex justify-around p-4">
+              <div>
+                <div class="font-bold text-2xl">234K</div>
+                <div class="text-sm text-slate-700">Quiz Attempts</div>
+              </div>
+              <div>
+                <div class="font-bold text-2xl">45K</div>
+                <div class="text-sm text-slate-700">Fantasy Teams</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Our Partners and sponsors -->
+   <footer id="about" class="scroll-mt-24">
+        <section>
+      <div class="bg-primary  p-4 text-white">
+        <div class="border-b pb-8 border-slate-700 border-shadow-lg">
+          <div class="text-white text-2xl font-semibold text-center p-4">Our Partners and Sponsors</div>
+           <div class="lg:flex lg:justify-around ">
+            <div class="flex justify-around  py-6 ">
+            <div class="lg:pr-48">
+              <img src="./assets/sponsors/sidhhartha-bank.png" alt="sidhhartha bank" class="h-12 w-12 rounded-sm">
+            </div>
+            <div>
+              <img src="./assets/sponsors/ncell-logo.jpg" alt="ncell" class="h-12 w-12 rounded-sm">
+            </div>
+          </div>
+            <div class="flex justify-around pt-6">
+            <div class="lg:pr-48">
+              <img src="./assets/sponsors/red-bull-logo-png.png" alt="red bull" class="h-12 w-12 rounded-sm ">
+            </div>
+            <div>
+              <img src="./assets/sponsors/dream-11.jpg" alt="dream 11 " class="h-12 w-12 rounded-sm ">
+            </div>
+          </div>
+          </div>
+        </div>
+       
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 border-b pb-8 border-slate-700 border-shadow-lg">
+           <div class="m-4">
+          <div class="flex justify-center items-center ">
+            <div>
+              <img src="./assets/team-logos/npl.png" alt="NPL" class="h-16 w-16">
+          </div>
+            <div class="text-white font-bold text-xl p-2">Nepal Premier League</div>
+          </div>
+          <div class="text-zinc-400 text-center">
+            <h1>Nepal's premier cricket tournament bringing together the best talent from across the nation. Experience the thrill of T20 cricket at its finest.</h1>
+          </div>
+          <div class=" m-2 text-2xl flex justify-center text-center ">
+            <div class="px-2"><i class="fa-brands fa-facebook"></i></div>
+            <div class="px-2"><i class="fa-brands fa-instagram"></i></div>
+            <div class="px-2"><i class="fa-brands fa-youtube"></i></div>
+           <div class="px-2"> <i class="fa-brands fa-x-twitter"></i></div>
+          </div>
+        </div>
+        <div class="text-center mt-8">
+          <div class="text-xl font-semibold p-2">Quick Links</div>
+         <div class="text-slate-400 text-lg">
+           <div> <a href="#">Fixtures & Results</a></div>
+           <div><a href="#">Teams</a></div>
+           <div><a href="#">Players</a></div>
+          <div><a href="#">Statistics</a></div>
+          <div><a href="#">Points Table</a></div>
+           
+         </div>
+        </div>
+        <div class="text-center mt-8">
+          <div class="text-xl font-semibold p-2">Tournament</div>
+          <div class="text-slate-400 text-lg">
+            <div><a href="#">About NPL</a></div>
+            <div><a href="#">News & Updates</a></div>
+            <div><a href="#">Fan Zone</a></div>
+            <div><a href="#">Fantasy League</a></div>
+            <div><a href="#">Buy Tickets</a></div>
+            <div><a href="#">Venues</a></div>
+          </div>
+        </div>
+        <div class="mt-8 text-center">
+          <div class="text-2xl font-semibold">Stay Connected</div>
+          <div class="text-gray-400">Get the latest NPL updates delivered to your inbox.
+        </div> 
+       <div class="flex flex-col justify-center items-center">
+         <div class="m-2 p-2">
+          <input type="email" placeholder="Enter your Email" class="p-1 rounded  lg:w-64 h-auto border border-white bg-blue-50 text-black">
+        </div>
+        <div class="bg-gradient-to-r from-red-600 to-blue-600 p-1 w-48 lg:w-64 h-auto rounded text-lg hover:text-orange-400">
+          <button>Subscribe</button>
+        </div>
+       </div>
+       <div class="m-2 flex justify-center">
+       <div>
+         <i class="fa-solid fa-envelope"></i>
+       </div>
+       <div class="px-2">info@npl.com.np</div>
+       
+       </div>
+        <div class="m-2 flex justify-center">
+       <div>
+         <i class="fa-solid fa-phone"></i>
+       </div>
+       <div class="px-2">+97701457896</div>
+       
+       </div>
+       <div class="m-2 flex justify-center">
+       <div>
+         <i class="fa-solid fa-location-dot"></i>
+       </div>
+       <div class="px-2">Kathmandu, Nepal</div>
+       
+       </div>
+       
+      </div>
+        </div>
+        <div class="md:flex md:justify-around ">
+          <div class="flex text-sm m-4 text-center">
+            <div >
+              <i class="fa-regular fa-copyright"></i>
+            </div>
+            <div class="px-2">2025 Nepal Premier League. All rights reserved.</div>
+          </div>
+          <div class="flex m-4 text-sm text-center">
+            <div class="px-4">
+              <a href="#">Privacy Policy</a>
+            </div>
+                        <div class="px-4">
+              <a href="#">Terms of Service</a>
+            </div>
+                        <div>
+              <a href="#">Contact US</a>
+            </div>
+          </div>
+        </div>
+    </section>
+   </footer>
+  </body>
+</html>
